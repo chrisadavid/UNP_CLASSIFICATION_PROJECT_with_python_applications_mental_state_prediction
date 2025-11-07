@@ -1,0 +1,2 @@
+# UNP_CLASSIFICATION_PROJECT_with_python_applications_mental_state_prediction
+Developed a Credit Card Risk Classification Model using Python to predict the likelihood of default based on customer demographics, financial behavior, and transaction patterns. Performed comprehensive data preprocessing, exploratory data analysis (EDA), and trained classification models to identify key factors influencing credit risk levels.
